@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Exo 02 - Nike.</title>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- DIV contenant toutes les images -->
+        <div class="cards">
+
+            <!-- ***SMALL CARDS*** -->
+
+            <!-- structure unique img -->
+            <div class="card card--small">
+                <a href="index.html">
+                    <img src="img/1.png" alt="">
+                </a>
+                <div class="link_area btn_right">
+                    <a class="button" href="index.html">Homme</a>
+                </div>
+            </div>
+            <!-- ******************** -->
+
+            <div class="card card--small">
+                <a href="index.html">
+                    <img src="img/2.png" alt="">
+                </a>
+                <div class="link_area btn_right">
+                    <a class="button" href="index.html">Femme</a>
+                </div>
+            </div>
+
+            <div class="card card--small">
+                <a href="index.html">
+                    <img src="img/3.png" alt="">
+                </a>
+                <div class="link_area btn_right">
+                    <a class="button" href="index.html">Ado</a>
+                    <a class="button" href="index.html">Enfant</a>
+                </div>
+            </div>
+
+            <!-- ***MEDIUM CARDS*** -->
+            <div class="card card--medium">
+                <a href="index.html">
+                    <img src="img/4.jpg" alt="">
+                </a>
+                <div class="link_area btn_left">
+                    <div class="text">
+                        <h2>Nike Football</h2>
+                        <h1>Pack Mad Energy</h1>
+                    </div>
+                    <div>
+                        <a class="button" href="index.html">Acheter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card card--medium">
+                <a href="index.html">
+                    <img src="img/5.jpg" alt="">
+                </a>
+                <div class="link_area btn_left">
+                    <div class="text">
+                        <h2>Nike Football</h2>
+                        <h1>Pack Mad Energy</h1>
+                    </div>
+                    <div>
+                        <a class="button" href="">Acheter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card card--medium">
+                <a href="index.html">
+                    <img src="img/6.jpg" alt="">
+                </a>
+                <div class="link_area btn_left">
+                    <div class="text">
+                        <h2>Nike Football</h2>
+                        <h1>Pack Mad Energy</h1>
+                    </div>
+                    <div>
+                        <a class="button" href="index.html">Acheter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card card--medium">
+                <a href="">
+                    <img src="img/7.jpg" alt="">
+                </a>
+                <div class="link_area btn_left">
+                    <div class="text">
+                        <h2>Nike Football</h2>
+                        <h1>Pack Mad Energy</h1>
+                    </div>
+                    <div>
+                        <a class="button" href="index.html">Acheter</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ***BIG CARD*** -->
+
+            <div class="card card--large">
+                <a href="index.html">
+                    <!-- Pour le changement d'image, on définit une largeur maximale de 649 px ; tant que cette largeur n'est pas dépassée, c'est l'image indiquée dans « srcset » qui est utilisée ; une fois cette largeur dépassée, c'est l'image indiquée dans « src » qui est choisie-->
+                    <picture>
+                        <source media="(max-width: 649px)" srcset="img/8_small.jpg">
+                        <img src="img/8.jpg" alt="">
+                    </picture>
+                </a>
+                <div class="link_area btn_left">
+                    <div class="text text_big">
+                        <h2>Confort sur mesure du matin au soir</h2>
+                        <h1>Collection Nike 24.7</h1>
+                    </div>
+                    <div>
+                        <a class="button button_big" href="index.html">Acheter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- POUR LE SCROLLER : j'ai créé une classe « scroller » pour la balise div qui contient toutes les images. On réutilise les mêmes classes que dans les autres sections, à l'exception d'une nouvelle classe « img--scroll » pour gérer les propriétés des images dans le scroller -->
+        <div>
+            <h2>Nos modèles iconiques</h2>
+            <div class="scroller">
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe1-mobile.png">
+                            <img src="img/shoe1.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe2-mobile.png">
+                            <img src="img/shoe2.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe3-mobile.png">
+                            <img src="img/shoe3.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe4-mobile.png">
+                            <img src="img/shoe4.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe5-mobile.png">
+                            <img src="img/shoe5.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe6-mobile.png">
+                            <img src="img/shoe6.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe7-mobile.png">
+                            <img src="img/shoe7.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card img--scroll">
+                    <a href="index.html">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="img/shoe8-mobile.png">
+                            <img src="img/shoe8.png" alt="">
+                        </picture>
+                    </a>
+                    <div class="link_area btn_left">
+                        <div>
+                            <a class="button button" href="index.html">Acheter</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

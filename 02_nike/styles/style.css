@@ -1,0 +1,192 @@
+/* Permet de faire tenir les padding & border dans les largeurs des boites */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+/* Fait tenir les images dans leur parent et enlève l'espacement en bottom */
+img {
+    display: block;
+    width:100%;
+}
+
+
+/* *{
+    border: 1px solid red;
+} */
+
+/* Police directement sur le corps (déjà dans VS code) */
+body{
+    margin:0;
+    background-color: #f5f5dc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.wrapper{
+    margin: auto; 
+}
+
+/* comme propriété pour les liens, pour l'instant seulement cela */
+a{
+    text-decoration: none;
+}
+
+.card{
+    position: relative;
+    margin-bottom: 5px; 
+}
+
+/* TRÈS IMPORTANT : placer Flex sur le parent CARDS (en colonne pour la version mobile) */
+.cards {
+    display: flex;
+    flex-direction: column;
+}
+
+.card--small{
+    position: relative;
+    max-width: 100%;
+}
+
+/* Pour mieux gérer les propriétés qui diffèrent dans les boutons (parfois à droite ou à gauche, parfois doubles), je diviserais mieux les classes.*/
+.button {
+    /* position: absolute; */
+    background-color: aliceblue;
+    padding: 5px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;  
+}
+.btn_right{
+    right: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+/* la classe du div qui regroupe h1, h2 et les liens sur l'image - */
+.link_area{
+    position: absolute;
+    bottom: 30px; 
+}
+
+
+.card--medium{
+    position: relative;
+    max-width: 100%;
+}
+
+.btn_left{
+    left: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+/* classe qui gère les propriétés H1 et H2  */
+.text{
+    position: absolute;
+    width: 20vw;
+    bottom: 35px;
+    color: aliceblue;
+}
+
+.text h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.text h1 {
+    font-size: 22px;
+}
+
+/* classes qui gèrent le texte et le lien de la grande image à part (changement de couleurs) */
+.text_big {
+    color: rgb(0, 0, 0);
+}
+
+.button_big {
+    background-color: black;
+    color: white;
+}
+
+
+/* scroroller */
+
+/* div scroller, con proprietà FLEX e dove si inserisce SCOLLBAR */
+.scroller {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    scrollbar-color: #343434 transparent;
+    gap: 15px;
+}
+
+
+.img--scroll {   
+    /*  Combien d'espace l'élément occupe-t-il s'il y en a de libre (il doit rester identique, donc 0)*/
+    flex-grow: 0;
+    /* de combien l'élément est-il réduit si l'espace est plus petit (il doit rester identique, donc 0)*/
+    flex-shrink: 0;
+    /* dimension initiale de l'élément */
+    flex-basis: 350px;
+    /* version raccourcie= flex : 0 0 350px ; */ 
+}
+
+
+::selection{
+    color: crimson;
+}
+
+/* ******fin partie mobile******* */
+
+
+@media screen and (min-width:650px){
+    .wrapper{
+    padding: 0 20px;    
+    }
+    
+    /* emplacer FLEX DIRECTION par ROW pour les versions plus grandes, et ajouter WRAP pour passer à la ligne suivante */
+    .cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .card--small{
+    position: relative;
+    width: calc((100% - 30px)/3);
+    }
+    
+    /* On modifie la taille de l'image */
+    .img--scroll {
+    flex: 0 0 500px;
+    }
+
+}
+
+@media screen and (min-width:960px){
+    .wrapper{
+    padding: 0 50px;    
+    }
+    .cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    }
+    .btn_right{
+    right: 40px;
+    display: flex;
+    gap: 10px;
+    }
+    .card--medium{
+    position: relative;
+    width: calc((100% - 20px)/2);
+    }
+
+    /* On modifie la taille de l'image */
+    .img--scroll {
+    flex: 0 0 600px;
+    }
+}
